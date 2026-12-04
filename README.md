@@ -69,3 +69,14 @@ python -m pytest -q
 ## Tools
 
 Python (pandas, NumPy, statsmodels, Matplotlib), pytest
+
+## Interactive app
+
+`app.py` is a Streamlit app that presents the results: the raw and adjusted gaps, both charts, the model comparison table and the model 3 odds ratios with plain labels. It reads only the saved files in `outputs/`, so it runs without the raw HMDA file once the pipeline has been run.
+
+```bash
+pip3 install -r requirements.txt
+streamlit run app.py
+```
+
+The app opens at `localhost:8501`.
