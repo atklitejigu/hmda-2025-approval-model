@@ -85,7 +85,7 @@ The app opens at `localhost:8501`.
 
 ## Related project
 
-[Disparities in Mortgage Approval Rates: DC Metro HMDA 2025](https://github.com/atklitejigu/hmda-2025-approval-disparities) describes the same 2025 data in a Tableau dashboard ([live dashboard](https://public.tableau.com/app/profile/alazar.tesfaye/viz/2025ApprovalDiparity)), with approval rates by race, income and age. This repo asks how much of those gaps remain after underwriting controls.
+[Disparities in Mortgage Approval Rates: DC Metro HMDA 2025](https://github.com/atklitejigu/hmda-2025-approval-disparities) describes the same 2025 data in a Tableau dashboard ([live dashboard](https://public.tableau.com/app/profile/NEWNAME/viz/2025ApprovalDiparity)), with approval rates by race, income and age. This repo asks how much of those gaps remain after underwriting controls.
 
 ## Plain-language summary
 
