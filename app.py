@@ -43,7 +43,7 @@ c2.metric("Black and White gap, adjusted", f"{adjusted['black_white_gap']:.1f} p
 c3.metric("Share of gap explained", f"{1 - adjusted['black_white_gap'] / raw['black_white_gap']:.0%}")
 
 st.subheader("The gap as controls are added")
-st.image(str(config.FIGURES / "gap_by_model.png"))
+st.image(str(config.FIGURES / "gap_by_model.png"), width=900)
 st.dataframe(
     comparison.rename(columns={"model": "Model", "n": "Applications", "pseudo_r2": "Pseudo R2",
                                "black_white_gap": "Black and White gap",
@@ -51,7 +51,7 @@ st.dataframe(
     hide_index=True, width="stretch")
 
 st.subheader("Adjusted approval rates by race")
-st.image(str(config.FIGURES / "adjusted_approval_by_race.png"))
+st.image(str(config.FIGURES / "adjusted_approval_by_race.png"), width=900)
 st.write("Adjusted rates give every applicant each race in turn, predict approval from "
          "model 3, and average the predictions, so the mix of income, debt to income and "
          "other factors is the same for every group.")

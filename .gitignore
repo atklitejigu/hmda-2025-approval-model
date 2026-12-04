@@ -6,3 +6,5 @@ __pycache__/
 .env
 .agents/
 .claude/
+.agents/
+.claude/

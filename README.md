@@ -1,5 +1,7 @@
 # How Much of the Mortgage Approval Gap Do Underwriting Factors Explain? 2025 HMDA, DC Metro
 
+**Live app:** https://hmda-2025-approval-model.streamlit.app
+
 Logistic regression analysis of 2025 Home Mortgage Disclosure Act (HMDA) data for the Arlington, Alexandria, Reston metropolitan division (MSA/MD 11694). It follows the descriptive dashboard in [hmda-2025-approval-disparities](https://github.com/atklitejigu/hmda-2025-approval-disparities) and asks how much of the racial gap in approval rates remains after controlling for the underwriting factors public HMDA data records.
 
 ## Key findings
