@@ -42,6 +42,13 @@ c2.metric("Black and White gap, adjusted", f"{adjusted['black_white_gap']:.1f} p
           f"{adjusted['black_white_gap'] - raw['black_white_gap']:.1f} pts", delta_color="inverse")
 c3.metric("Share of gap explained", f"{1 - adjusted['black_white_gap'] / raw['black_white_gap']:.0%}")
 
+summary_path = config.ROOT / "outputs" / "summary.md"
+if summary_path.exists():
+    st.subheader("Summary")
+    st.markdown(summary_path.read_text())
+    st.caption("Drafted with the Claude API from the result tables (src/summarize.py). "
+               "Every number was checked against the tables and the text reviewed by the author.")
+
 st.subheader("The gap as controls are added")
 st.image(str(config.FIGURES / "gap_by_model.png"), width=900)
 st.dataframe(

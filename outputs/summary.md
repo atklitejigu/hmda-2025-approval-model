@@ -1,0 +1,5 @@
+This summary looks at 2025 mortgage applications for home purchases in the Arlington, Alexandria, Reston area. Approval rates differed by race. Without any adjustments, White applicants were approved 96.2% of the time and Black applicants 85.4%, a gap of 10.8 points.
+
+We then compared applicants with similar incomes, debt loads, loan sizes, loan to home value ratios, and loan types. After these adjustments, the approval rate was 95.2% for White applicants and 89.3% for Black applicants. The gap fell by 4.8 points, from 10.8 to 6.0, so these factors explain 44% of it. Applications missing debt or home value information, about 7% of the total, were excluded, and they were denied more often. That means the results may not fully reflect all applicants.
+
+The remaining gap of 6.0 points is a difference after observable controls. It is not proof of discrimination, because public HMDA data has no credit scores, assets or employment history. Those missing details could matter, so this analysis cannot tell us why the gap remains. It does show that differences between groups persist even after accounting for the available information.

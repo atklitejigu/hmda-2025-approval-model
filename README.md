@@ -86,3 +86,12 @@ The app opens at `localhost:8501`.
 ## Related project
 
 [Disparities in Mortgage Approval Rates: DC Metro HMDA 2025](https://github.com/atklitejigu/hmda-2025-approval-disparities) describes the same 2025 data in a Tableau dashboard ([live dashboard](https://public.tableau.com/app/profile/alazar.tesfaye/viz/2025ApprovalDiparity)), with approval rates by race, income and age. This repo asks how much of those gaps remain after underwriting controls.
+
+## Plain-language summary
+
+`src/summarize.py` sends the two result tables to the Claude API and saves a short summary for general readers to `outputs/summary.md`, which the app displays. The prompt requires the model to use only numbers from the tables and to state that the remaining gap is not proof of discrimination. The script then checks every number in the reply against the tables and flags any that do not match. It runs once, offline, so the API key stays local and the published text is reviewed before release.
+
+```bash
+echo "ANTHROPIC_API_KEY=your_key" > .env   # .env is git ignored
+python3 -m src.summarize
+```
