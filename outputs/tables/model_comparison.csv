@@ -1,0 +1,5 @@
+model,n,pseudo_r2,White,Asian,Hispanic or Latino,Black,Joint,black_white_gap,hispanic_white_gap
+1. Race only,27527,0.039,96.2,91.5,90.4,85.4,95.3,10.8,5.8
+2. + Income,27527,0.075,96.0,91.5,92.1,86.2,94.2,9.8,3.9
+"3. + DTI, LTV, loan size, loan type",27527,0.241,95.2,92.0,93.0,89.3,94.2,6.0,2.2
+4. + Race x income,27527,0.242,95.2,92.0,92.8,89.2,94.0,6.0,2.4
