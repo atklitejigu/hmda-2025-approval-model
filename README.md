@@ -1,4 +1,4 @@
-# How Much of the Mortgage Approval Gap Do Underwriting Factors Explain? 2025 HMDA, DC Metro
+# How Much of the Mortgage Approval Gap Do Underwriting Factors Explain? 2025 HMDA, Arlington, Alexandria, Reston Division
 
 **Live app:** https://hmda-2025-approval-model.streamlit.app
 
@@ -85,7 +85,7 @@ The app opens at `localhost:8501`.
 
 ## Related project
 
-[Disparities in Mortgage Approval Rates: DC Metro HMDA 2025](https://github.com/atklitejigu/hmda-2025-approval-disparities) describes the same 2025 data in a Tableau dashboard ([live dashboard](https://public.tableau.com/app/profile/atklit.ejigu/viz/2025ApprovalDiparity)), with approval rates by race, income and age. This repo asks how much of those gaps remain after underwriting controls.
+[Disparities in Mortgage Approval Rates: 2025 HMDA, Arlington, Alexandria, Reston Division](https://github.com/atklitejigu/hmda-2025-approval-disparities) describes the same 2025 data in a Tableau dashboard ([live dashboard](https://public.tableau.com/app/profile/atklit.ejigu/viz/2025ApprovalDiparity)), with approval rates by race, income and age. This repo asks how much of those gaps remain after underwriting controls.
 
 ## Plain-language summary
 
